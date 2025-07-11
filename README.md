@@ -1,1 +1,1 @@
-# diffusion_model_from_scratch
+### Reconstructed the complete Stable Diffusion v1.5 architecture using PyTorch
